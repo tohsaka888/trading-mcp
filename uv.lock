@@ -48,14 +48,15 @@ wheels = [
 
 [[package]]
 name = "akshare-proxy-patch"
-version = "0.2.13"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "curl-cffi" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4b/78/6b22f9c595863aab05c57f6545858d2163310971135675c2bf7d1b8c5e8d/akshare_proxy_patch-0.2.13.tar.gz", hash = "sha256:9d95cefad10680e08ecad28bff0d0e3e406f281a7cf44b71d77b8c6026fc3e19", size = 4753, upload-time = "2026-03-14T00:46:10.449Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/8f/81fafcde2bb0b0315c7afbd9e60017c298622079025941d76d44f2b5193d/akshare_proxy_patch-0.5.0.tar.gz", hash = "sha256:1479f40ce38d63e0d99211bf382a512a8cc4f28adf62569728e3b40b4d0caec3", size = 25221, upload-time = "2026-06-13T13:44:33.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/49/df0b27c28f97cd6d6e56dc6fd79b18709ed3709a26e372216af88c148700/akshare_proxy_patch-0.2.13-py3-none-any.whl", hash = "sha256:d9cdcd42ffbfc0497433646e9de33f4fa7b286130e677c0c134c00600b37c281", size = 4815, upload-time = "2026-03-14T00:46:09.183Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/78/75d3e106bba8955c64eb491bcecd3d4f6c75a89bdc49e28d83fca94390f0/akshare_proxy_patch-0.5.0-py3-none-any.whl", hash = "sha256:6ecc55b861db65c0b96e0d4c41956bc93f7fc1841e5e4558cf82a101142cbc23", size = 25878, upload-time = "2026-06-13T13:44:31.858Z" },
 ]
 
 [[package]]
@@ -1025,14 +1026,14 @@ wheels = [
 
 [[package]]
 name = "starlette"
-version = "0.52.1"
+version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c4/68/79977123bb7be889ad680d79a40f339082c1978b5cfcf62c2d8d196873ac/starlette-0.52.1.tar.gz", hash = "sha256:834edd1b0a23167694292e94f597773bc3f89f362be6effee198165a35d62933", size = 2653702, upload-time = "2026-01-18T13:34:11.062Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/e3/7c1dc7381d9f8ab7d854328ebfa884e62cb3f3d8549ddfd37c7814f42afa/starlette-1.3.1.tar.gz", hash = "sha256:05d0213193f2fbaae60e2ecb593b4add4262ad4e46536b54abe36f11a71724e0", size = 2703240, upload-time = "2026-06-12T09:23:11.602Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/0d/13d1d239a25cbfb19e740db83143e95c772a1fe10202dda4b76792b114dd/starlette-0.52.1-py3-none-any.whl", hash = "sha256:0029d43eb3d273bc4f83a08720b4912ea4b071087a3b48db01b7c839f7954d74", size = 74272, upload-time = "2026-01-18T13:34:09.188Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/bb/2799cc2ede3ed41131f8975621e7213dfc7ef4acbbaadfa440f32500c370/starlette-1.3.1-py3-none-any.whl", hash = "sha256:c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6", size = 73632, upload-time = "2026-06-12T09:23:10.017Z" },
 ]
 
 [[package]]
