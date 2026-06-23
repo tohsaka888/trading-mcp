@@ -48,14 +48,15 @@ wheels = [
 
 [[package]]
 name = "akshare-proxy-patch"
-version = "0.2.13"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "curl-cffi" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4b/78/6b22f9c595863aab05c57f6545858d2163310971135675c2bf7d1b8c5e8d/akshare_proxy_patch-0.2.13.tar.gz", hash = "sha256:9d95cefad10680e08ecad28bff0d0e3e406f281a7cf44b71d77b8c6026fc3e19", size = 4753, upload-time = "2026-03-14T00:46:10.449Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/8f/81fafcde2bb0b0315c7afbd9e60017c298622079025941d76d44f2b5193d/akshare_proxy_patch-0.5.0.tar.gz", hash = "sha256:1479f40ce38d63e0d99211bf382a512a8cc4f28adf62569728e3b40b4d0caec3", size = 25221, upload-time = "2026-06-13T13:44:33.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/49/df0b27c28f97cd6d6e56dc6fd79b18709ed3709a26e372216af88c148700/akshare_proxy_patch-0.2.13-py3-none-any.whl", hash = "sha256:d9cdcd42ffbfc0497433646e9de33f4fa7b286130e677c0c134c00600b37c281", size = 4815, upload-time = "2026-03-14T00:46:09.183Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/78/75d3e106bba8955c64eb491bcecd3d4f6c75a89bdc49e28d83fca94390f0/akshare_proxy_patch-0.5.0-py3-none-any.whl", hash = "sha256:6ecc55b861db65c0b96e0d4c41956bc93f7fc1841e5e4558cf82a101142cbc23", size = 25878, upload-time = "2026-06-13T13:44:31.858Z" },
 ]
 
 [[package]]
@@ -773,16 +774,16 @@ wheels = [
 
 [[package]]
 name = "pydantic-settings"
-version = "2.12.0"
+version = "2.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/43/4b/ac7e0aae12027748076d72a8764ff1c9d82ca75a7a52622e67ed3f765c54/pydantic_settings-2.12.0.tar.gz", hash = "sha256:005538ef951e3c2a68e1c08b292b5f2e71490def8589d4221b95dab00dafcfd0", size = 194184, upload-time = "2025-11-10T14:25:47.013Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5c/b5/8f48e906c3e0205276e8bd8cb7512217a87b2685304d64be27cad5b3019f/pydantic_settings-2.14.2.tar.gz", hash = "sha256:c19dd64b19097f1de80184f0cc7b0272a13ae6e170cbf240a3e27e381ed14a5f", size = 237700, upload-time = "2026-06-19T13:44:56.324Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c1/60/5d4751ba3f4a40a6891f24eec885f51afd78d208498268c734e256fb13c4/pydantic_settings-2.12.0-py3-none-any.whl", hash = "sha256:fddb9fd99a5b18da837b29710391e945b1e30c135477f484084ee513adb93809", size = 51880, upload-time = "2025-11-10T14:25:45.546Z" },
+    { url = "https://files.pythonhosted.org/packages/77/c1/6e422f34e569cf8e18df68d1939c81c099d2b61e4f7d9621c8a77560799c/pydantic_settings-2.14.2-py3-none-any.whl", hash = "sha256:a20c97b37910b6550d5ea50fbcc2d4187defe58cd57070b73863d069419c9440", size = 61715, upload-time = "2026-06-19T13:44:55.02Z" },
 ]
 
 [[package]]
@@ -1114,7 +1115,7 @@ requires-dist = [
     { name = "numpy", specifier = ">=1.26.0" },
     { name = "pandas", specifier = ">=2.2.0" },
     { name = "pydantic", specifier = ">=2.12.5" },
-    { name = "pydantic-settings", specifier = ">=2.2.1" },
+    { name = "pydantic-settings", specifier = ">=2.14.2" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.0.3" },
     { name = "ta-lib", specifier = ">=0.6.8" },
 ]
