@@ -48,14 +48,15 @@ wheels = [
 
 [[package]]
 name = "akshare-proxy-patch"
-version = "0.2.13"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "curl-cffi" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4b/78/6b22f9c595863aab05c57f6545858d2163310971135675c2bf7d1b8c5e8d/akshare_proxy_patch-0.2.13.tar.gz", hash = "sha256:9d95cefad10680e08ecad28bff0d0e3e406f281a7cf44b71d77b8c6026fc3e19", size = 4753, upload-time = "2026-03-14T00:46:10.449Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/8f/81fafcde2bb0b0315c7afbd9e60017c298622079025941d76d44f2b5193d/akshare_proxy_patch-0.5.0.tar.gz", hash = "sha256:1479f40ce38d63e0d99211bf382a512a8cc4f28adf62569728e3b40b4d0caec3", size = 25221, upload-time = "2026-06-13T13:44:33.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/49/df0b27c28f97cd6d6e56dc6fd79b18709ed3709a26e372216af88c148700/akshare_proxy_patch-0.2.13-py3-none-any.whl", hash = "sha256:d9cdcd42ffbfc0497433646e9de33f4fa7b286130e677c0c134c00600b37c281", size = 4815, upload-time = "2026-03-14T00:46:09.183Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/78/75d3e106bba8955c64eb491bcecd3d4f6c75a89bdc49e28d83fca94390f0/akshare_proxy_patch-0.5.0-py3-none-any.whl", hash = "sha256:6ecc55b861db65c0b96e0d4c41956bc93f7fc1841e5e4558cf82a101142cbc23", size = 25878, upload-time = "2026-06-13T13:44:31.858Z" },
 ]
 
 [[package]]
@@ -511,7 +512,7 @@ wheels = [
 
 [[package]]
 name = "mcp"
-version = "1.26.0"
+version = "1.27.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -529,9 +530,9 @@ dependencies = [
     { name = "typing-inspection" },
     { name = "uvicorn", marker = "sys_platform != 'emscripten'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fc/6d/62e76bbb8144d6ed86e202b5edd8a4cb631e7c8130f3f4893c3f90262b10/mcp-1.26.0.tar.gz", hash = "sha256:db6e2ef491eecc1a0d93711a76f28dec2e05999f93afd48795da1c1137142c66", size = 608005, upload-time = "2026-01-24T19:40:32.468Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/3c/347cf965d313f5d41764e7d46bea6ffe7d9ef13b983cc429b0340962a082/mcp-1.27.2.tar.gz", hash = "sha256:8e02db104096d1c25b28e64bde29a5c32b31bc241710213e12fd4d84985bdfef", size = 621116, upload-time = "2026-05-29T17:16:04.039Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fd/d9/eaa1f80170d2b7c5ba23f3b59f766f3a0bb41155fbc32a69adfa1adaaef9/mcp-1.26.0-py3-none-any.whl", hash = "sha256:904a21c33c25aa98ddbeb47273033c435e595bbacfdb177f4bd87f6dceebe1ca", size = 233615, upload-time = "2026-01-24T19:40:30.652Z" },
+    { url = "https://files.pythonhosted.org/packages/c9/11/252c6f971dc4f16af1d98a1c469d8ba523aab00d1bb76b4d3bc1ff32eacc/mcp-1.27.2-py3-none-any.whl", hash = "sha256:d6ff5160c6ca65d93013626efb3fc249de683c30b2d8570755ceddd490344de5", size = 220498, upload-time = "2026-05-29T17:16:02.442Z" },
 ]
 
 [package.optional-dependencies]
